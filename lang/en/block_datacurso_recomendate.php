@@ -23,7 +23,6 @@
  * @license     https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-
 defined('MOODLE_INTERNAL') || die();
 $string['blocktitle'] = 'Courses based on your preferences';
 $string['datacurso_recomendate:addinstance'] = 'Add a new Recommended courses block';
