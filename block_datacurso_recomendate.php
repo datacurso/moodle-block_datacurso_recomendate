@@ -115,7 +115,7 @@ class block_datacurso_recomendate extends block_base {
 
     /**
      * Generates a default course image URL.
-     * Uses Moodle’s built-in system or a placeholder image.
+     * Uses Moodle's generated image, never an external service.
      *
      * @param int $courseid Course ID.
      * @return string Default image URL.
@@ -123,38 +123,8 @@ class block_datacurso_recomendate extends block_base {
     protected function get_default_course_image($courseid) {
         global $OUTPUT;
 
-        // Option 1: Use Moodle’s generated image system (Moodle 3.6+).
-        if (method_exists($OUTPUT, 'get_generated_image_for_id')) {
-            return $OUTPUT->get_generated_image_for_id($courseid);
-        }
-
-        // Option 2: Use the generic course image.
-        if (method_exists($OUTPUT, 'image_url')) {
-            return $OUTPUT->image_url('course_defaultimage', 'moodle')->out(false);
-        }
-
-        // Option 3: Generate a color pattern based on the course ID.
-        return $this->generate_pattern_image_url($courseid);
-    }
-
-    /**
-     * Generates a color-based pattern image URL for a course.
-     * Uses an external placeholder service.
-     *
-     * @param int $courseid Course ID.
-     * @return string Generated image URL.
-     */
-    protected function generate_pattern_image_url($courseid) {
-        // Generate a color based on the course ID.
-        $colors = [
-            '#1f77b4', '#ff7f0e', '#2ca02c', '#d62728', '#9467bd',
-            '#8c564b', '#e377c2', '#7f7f7f', '#bcbd22', '#17becf',
-        ];
-        $color = $colors[$courseid % count($colors)];
-        $color = str_replace('#', '', $color);
-
-        // Use placeholder.com or a custom image generator.
-        return "https://via.placeholder.com/400x200/{$color}/ffffff?text=Course+{$courseid}";
+        // Moodle's generated image, so no request leaves the site.
+        return $OUTPUT->get_generated_image_for_id($courseid);
     }
 
     /**

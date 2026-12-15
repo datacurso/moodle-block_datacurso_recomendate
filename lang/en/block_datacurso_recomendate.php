@@ -23,7 +23,6 @@
  * @license     https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-
 defined('MOODLE_INTERNAL') || die();
 $string['blocktitle'] = 'Courses based on your preferences';
 $string['datacurso_recomendate:addinstance'] = 'Add a new Recommended courses block';
@@ -32,7 +31,7 @@ $string['norecs'] = 'There are no recommended courses available at the moment.';
 $string['pluginname'] = 'Recommended courses';
 $string['poweredbydatacurso'] = 'Powered by';
 $string['preference'] = 'Category preference: {$a}%';
-$string['privacy:metadata'] = 'The block_datacurso_recomendate plugin does not store any personal data.';
+$string['privacy:metadata'] = 'The block_datacurso_recomendate plugin does not store any personal data on the Moodle server and does not send any data to an external service. To calculate the suggested courses it reads, inside Moodle, the ratings that the user gave in Ranking Activities AI (local_datacurso_ratings), where they are declared. The only value the block keeps is the view chosen by the user, which is saved only in the browser (local storage, key datacurso_recs_viewmode, value cards or list); it is never sent to Moodle and remains until the user clears the browser data.';
 $string['recserror'] = 'The recommended courses could not be loaded. Please try again later.';
 $string['satisfaction'] = 'Overall satisfaction: {$a}%';
 $string['score'] = 'Score: {$a}';
