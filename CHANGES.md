@@ -4,6 +4,11 @@ All notable changes to this plugin will be documented in this file.
 
 ## Unreleased
 
+
+## [1.0.7] - 2026-12-18
+
+Request limit v2, privacy fixes and clearer messages when the AI usage limit is reached. The AI provider now words the refusals in plain language and tells the moment to try again as "today at 9:03 PM", "tomorrow at 8:00 AM" or "on Monday 21 December at 8:00 AM", in the time zone and language of the user, without the year.
+
 ### Changed
 - The privacy declaration now states exactly what the block does: it stores no personal data on the server, reads the user's ratings from Ranking Activities AI, and keeps the chosen view only in the browser (key and values)
 
