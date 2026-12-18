@@ -2,6 +2,14 @@
 
 All notable changes to this plugin will be documented in this file.
 
+## Unreleased
+
+### Changed
+- The privacy declaration now states exactly what the block does: it stores no personal data on the server, reads the user's ratings from Ranking Activities AI, and keeps the chosen view only in the browser (key and values)
+
+### Removed
+- Unused fallback that built a course image URL on an external placeholder service
+
 ## [1.0.6] - 2026-11-04
 
 **Compatibility note:** This version is compatible from **Moodle 4.5** to **Moodle 5.3**.
