@@ -25,8 +25,8 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component = 'block_datacurso_recomendate';
-$plugin->release = '1.0.6';
-$plugin->version = 2026103000;
+$plugin->release = '1.0.7';
+$plugin->version = 2026121800;
 $plugin->requires = 2024100700;
 $plugin->maturity = MATURITY_STABLE;
 $plugin->supported = [405, 503];

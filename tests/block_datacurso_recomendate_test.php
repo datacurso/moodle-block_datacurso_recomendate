@@ -199,4 +199,20 @@ final class block_datacurso_recomendate_test extends \advanced_testcase {
         $this->assertStringNotContainsString('<script>alert(1)</script>', $html);
         $this->assertStringNotContainsString('" onerror="x', $html);
     }
+
+    /**
+     * The default course image never points to an external service.
+     */
+    public function test_default_course_image_is_local(): void {
+        $this->resetAfterTest();
+        $this->setAdminUser();
+
+        $block = new \block_datacurso_recomendate();
+        $method = new \ReflectionMethod($block, 'get_default_course_image');
+        $url = (string) $method->invoke($block, 7);
+
+        $this->assertStringNotContainsString('placeholder', $url);
+        $this->assertStringStartsWith('data:image/', $url);
+        $this->assertFalse(method_exists($block, 'generate_pattern_image_url'));
+    }
 }
