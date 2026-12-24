@@ -2,6 +2,24 @@
 
 All notable changes to this plugin will be documented in this file.
 
+## [1.0.7-wp] - 2026-12-23
+
+**Compatibility note:** This version is compatible only with **Moodle Workplace 4.5**.
+
+Brings release 1.0.7 to Moodle Workplace. The changes are listed under 1.0.7 below.
+
+## [1.0.7] - 2026-12-23
+
+**Compatibility note:** This version is compatible from **Moodle 4.5** to **Moodle 5.3**.
+
+### Changed
+
+- The privacy declaration now states exactly what the block does: it stores no personal data on the server, reads the user's ratings from Ranking Activities AI, and keeps the chosen view only in the browser (key and values) (BLOCK_DATACURSO_RECOMENDATE-PRIV-001; test: `tests/privacy/provider_test.php`, `test_reason_declares_browser_storage_and_ratings_read`)
+
+### Removed
+
+- Unused fallback that built a course image URL on an external placeholder service
+
 ## [1.0.6-wp] - 2026-11-04
 
 **Compatibility note:** This version is compatible only with **Moodle Workplace 4.5**.

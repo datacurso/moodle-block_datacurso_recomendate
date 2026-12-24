@@ -20,7 +20,7 @@ With this block, learners can easily discover new courses that match their inter
 
 ## Pre-requisites
 
-1. **Moodle 4.5 or higher**  
+1. **Moodle Workplace 4.5**  
 2. Install and configure the **Ranking Activities AI** plugin  
    → https://moodle.org/plugins/local_datacurso_ratings/versions  
 3. The **DataCurso AI Provider** plugin must also be installed and licensed  
